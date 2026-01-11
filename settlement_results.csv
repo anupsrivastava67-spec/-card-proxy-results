@@ -1,0 +1,4 @@
+txn_id,merchant,category,amount,default_card,default_reward,final_card,final_reward,reward_gain,reason,days_since_txn,locked
+1,Trader Joes,grocery,82.4,1,0.82,2,4.12,3.3,User rule,559,True
+2,Uber Eats,dining,34.1,1,0.34,2,1.36,1.02,Locked (settled),559,True
+3,Amazon,other,120.0,1,1.2,3,2.4,1.2,Optimization,558,True
